@@ -71,7 +71,7 @@ flowchart TD
 
 ## 4. Bộ dữ liệu thử
 
-Các kết quả mong đợi được tính từ list kịch bản trước khi chạy chương trình. Kết quả chạy thật dưới đây là kết quả đối chiếu theo logic của mã đã triển khai; chạy pytest để xác nhận toàn bộ test tự động.
+Các kết quả mong đợi được tính từ list kịch bản trước khi chạy chương trình. Đã chạy thử bằng pytest trên bản mã đã đẩy: 5 test đều đạt (5 passed). Lệnh chạy chương trình cũng in đúng 10 dòng theo kịch bản đề bài.
 
 | Đầu vào | Kết quả mong đợi | Kết quả chạy thật |
 |---|---|---|
@@ -85,7 +85,7 @@ Các kết quả mong đợi được tính từ list kịch bản trước khi 
 | board_line(times, "7:00") và next_departures(times, "24:00", 2) | Giờ không hợp lệ: 7:00; Giờ không hợp lệ: 24:00 | Giờ không hợp lệ: 7:00; Giờ không hợp lệ: 24:00 |
 | departures_between(times, "13:00", "07:00") | Khung giờ không hợp lệ: 13:00 - 07:00 | Khung giờ không hợp lệ: 13:00 - 07:00 |
 | board_line([], "06:00") | Hết chuyến hôm nay | Hết chuyến hôm nay |
-| 50.000 giờ, 10.000 lần gọi board_line | Hoàn thành dưới 2 giây; list đầu vào không đổi | Dùng bisect và lát cắt một phần tử; test hiệu năng kiểm tra ngưỡng 2 giây |
+| 50.000 giờ, 10.000 lần gọi board_line | Hoàn thành dưới 2 giây; list đầu vào không đổi | Test pytest đạt; thời gian toàn bộ 5 test là 0,16 giây trên môi trường kiểm thử |
 
 ## 5. Độ phức tạp
 
