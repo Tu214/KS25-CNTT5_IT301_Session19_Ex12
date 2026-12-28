@@ -3,7 +3,7 @@ from bisect import bisect_left, bisect_right
 
 
 def valid_time(t):
-    """Có sẵn. True nếu t đúng dạng HH:MM, giờ 00–23 và phút 00–59."""
+    """Có sẵn. True nếu t đúng dạng "HH:MM" với giờ 00–23, phút 00–59."""
     return len(t) == 5 and t[2] == ":" and t[:2].isdigit() and t[3:].isdigit() and int(t[:2]) < 24 and int(t[3:]) < 60
 
 
